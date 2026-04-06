@@ -1,0 +1,16 @@
+# External reference repo - not part of this project
+AudioSignalProcessingForML/
+
+# Nix/direnv
+.direnv/
+.envrc
+
+# Jupyter
+**/.ipynb_checkpoints/
+
+# Python virtualenvs
+amplitude_envelope/.venv/
+**/__pycache__/
+
+# Gradio runtime
+**/.gradio/
